@@ -26,23 +26,28 @@
 }
 
 
-.project-image {
+#pico-project .project-image {
   flex: 0 0 auto;         /* Keeps the iframe at its exact 621x513 size */
   float: none;            /* Overrides older template float rules if present */
+
+  /*
+  width="621" height="513" style="border:none; overflow:hidden"
+  */
 }
 
-.project-image iframe {
+#pico-project .project-image iframe {
   display: block;         /* Removes tiny bottom whitespace below the iframe */
   max-width: 100%;
 }
 
-.project-info {
+#pico-project .project-info {
   flex: 1;                /* Lets the text fill the remaining space on the right */
   margin-left: 0;         /* Overrides older template left margins if present */
   padding-top: 10px;
 }
 
     </style>
+
 </head>
 
 <body>
@@ -226,7 +231,7 @@
 
                  <div class="project shadow-large" id="pico-project">
                     <div class="project-image">
-                        <iframe src="https://www.lexaloffle.com/bbs/widget.php?pid=dekewoseku" width="621" height="513" style="border:none; overflow:hidden"></iframe>
+                        <iframe src="https://www.lexaloffle.com/bbs/widget.php?pid=dekewoseku"></iframe>
 
                        <!-- <img src="images/thumbnailforwebsitesmall.png" /> -->
                     </div>
